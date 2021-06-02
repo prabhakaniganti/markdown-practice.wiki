@@ -1,4 +1,4 @@
-# This is the Front Page
+# This is the Sample Page
 
 Begin with the usage of a Verb
 
@@ -28,4 +28,7 @@ A Comprehensive Visual Reference
 
 ![Visual Image](https://github.com/prabhakaniganti/markdown-practice/blob/main/english-for-everyone.jpg)
 
-### Create a link to webpage and to an email address
+### Create a link to webpage and an email address
+
+To know more about the English Grammar course click the below link
+[English Grammar for Beginners](https://www.udemy.com/course/english-grammar-for-beginners/?utm_source=adwords&utm_medium=udemyads&utm_campaign=DSA_Catchall_la.EN_cc.INDIA&utm_content=deal4584&utm_term=_._ag_82569850245_._ad_437477497173_._kw__._de_c_._dm__._pl__._ti_dsa-633195407190_._li_1007742_._pd__._&matchtype=b&gclid=EAIaIQobChMI_fCKxbL48AIVk34rCh1k5gM_EAAYAiAAEgKWofD_BwE)
