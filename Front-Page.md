@@ -1,9 +1,15 @@
-[Definition of a Verb](###Definition-of-a-Verb)
+# This is a Sample Page to practice Markdown
 
-
-# This is the Markdown Practice Sample Page
-
+***
 # Table of Contents
+* Create a List
+* Create a Table
+* Upload an Image
+* Create a link to webpage and an email id
+* Link to a YouTube video
+* Create a Table of Contents
+
+***
 
 ## To Write a Sentence and a Headline in Markdown
 
@@ -52,9 +58,15 @@ For further Information
 
 [Write us](mailto:prabha.kaniganti@gmail.com)
 
-## To provide a link to an YouTube Video
+## To provide a link to a YouTube Video
 
 ### Watch a Demo Class
 
 [Why is Grammar Important ?](https://www.youtube.com/watch?v=DYcIuh0VTqQ)
 
+## To Create Table of Contents Link 
+
+[Table of Contents](#Table-of-Contents)
+[Definition of a Verb](#Definition-of-a-Verb)
+[Different Types of Verbs](#Different-Types-of-Verbs)
+[A Simple way to understand Tenses](#A-Simple-way-to-understand-Tenses)
